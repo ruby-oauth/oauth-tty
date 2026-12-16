@@ -101,6 +101,7 @@ template_state:
     - gemfiles/ruby_3_4.gemfile
     - mise.toml
     - oauth-tty.gemspec
+    - sig/oauth/tty.rbs
     - spec/oauth/tty/version_spec.rb
   config_defaults:
     patterns:
