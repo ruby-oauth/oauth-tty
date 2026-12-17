@@ -89,7 +89,7 @@ if direct_sibling_gems.any? &&
 
     eval_nomono_gems(
       gems: direct_sibling_gems,
-      requirements: {"anonymous_loader" => ["~> 0.1", ">= 0.1.4"], "auth-sanitizer" => ["~> 0.2", ">= 0.2.4"], "version_gem" => ["~> 1.1", ">= 1.1.17"]},
+      requirements: {"anonymous_loader" => ["~> 0.1", ">= 0.1.6"], "auth-sanitizer" => ["~> 0.2", ">= 0.2.6"], "version_gem" => ["~> 1.1", ">= 1.1.18"]},
       prefix: "RUBY_OAUTH",
       path_env: "RUBY_OAUTH_DEV",
       root: ["src", "my", "ruby-oauth"],
@@ -138,6 +138,9 @@ eval_gemfile "gemfiles/modular/changelog.gemfile"
 
 # Optional
 eval_gemfile "gemfiles/modular/optional.gemfile"
+
+# Performance regression guards (Duel requires Ruby 3.4 or later)
+eval_gemfile "gemfiles/modular/duel.gemfile"
 
 ### Std Lib Extracted Gems
 eval_gemfile "gemfiles/modular/x_std_libs.gemfile"
